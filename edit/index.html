@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'self' blob: https://api.github.com; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<title>프로필 편집</title>
+<link rel="stylesheet" href="edit.css">
+</head>
+<body>
+<form id="login" autocomplete="on">
+  <h1>프로필 편집</h1>
+  <p>이 저장소에 쓸 수 있는 깃허브 권한 키가 있어야 열립니다.</p>
+  <input type="text" name="username" value="rinixxxrini" autocomplete="username" hidden>
+  <label for="token">깃허브 권한 키</label>
+  <input id="token" type="password" name="password" autocomplete="current-password" required placeholder="github_pat_…">
+  <button class="primary">열기</button>
+  <p id="loginMsg" role="alert"></p>
+  <p class="help">키는 이 창을 닫으면 사라지고 깃허브로만 전송됩니다. 브라우저의 비밀번호 저장 기능을 쓰면 다음에 자동으로 채워집니다.</p>
+</form>
+<div id="app" hidden>
+  <header>
+    <div class="seg" id="sections" role="group" aria-label="편집 메뉴"></div>
+    <button id="undo" type="button">되돌리기</button>
+    <button id="peek" type="button" aria-pressed="false">미리보기</button>
+    <button id="publish" type="button" class="primary">게시</button>
+  </header>
+  <p id="status" role="status"></p>
+  <div id="form"></div>
+  <div id="preview"><div class="seg" id="device" role="group" aria-label="미리보기 크기"></div><iframe title="미리보기" sandbox="allow-same-origin"></iframe></div>
+</div>
+<dialog id="cropper" aria-label="이미지 자르기">
+  <p class="help">끌어서 옮기고, 두 손가락이나 휠로 크기를 조절하세요.</p>
+  <div id="stage" tabindex="0" aria-label="이미지 위치. 방향키로 옮길 수 있습니다."><img alt="" draggable="false"></div>
+  <label>크기 <input id="zoom" type="range" min="0" max="1" step="0.001"></label>
+  <div class="seg" id="ratios" role="group" aria-label="모양"></div>
+  <p class="help" id="cropNote"></p>
+  <div class="row end"><button type="button" id="cropCancel">취소</button><button type="button" id="cropOk" class="primary">적용</button></div>
+</dialog>
+<script src="../icons.js"></script>
+<script src="../render.js"></script>
+<script src="edit.js"></script>
+</body>
+</html>

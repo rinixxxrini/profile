@@ -1,0 +1,16 @@
+{
+  "title": "rinixxxrini",
+  "theme": {"page":"#dfe8f5","card":"#ffffff","ink":"#1d2440","line":"#1d2440","deco":"dots","decoColor":"#c9d7ee","hfont":"bagel","bfont":"plex","radius":20,"border":0,"shadow":"soft","scale":1,"width":620,"tabs":"folder","tabPos":"top","buttons":"fill","profile":"center"},
+  "bg": {"mode":"cover","x":50,"y":50,"size":200,"dim":0},
+  "tabs": [
+    {"id":"me","name":"소개","color":"#3f5bd8","blocks":[
+      {"type":"profile","name":"rinixxxrini","bio":"굿즈 살 때 쓰기 좋은 페이지를 만들고 있어요.","size":200}
+    ]},
+    {"id":"made","name":"만든 것","color":"#f2637e","blocks":[
+      {"type":"links","items":[
+        {"title":"GOODS LIST","desc":"콜라보 팝업·카페 굿즈 리스트와 특전 계산기","url":"https://rinixxxrini.github.io/"},
+        {"title":"아크릴 스탠드 · 코롯토","desc":"실물 비율 미리보기","url":"https://rinixxxrini.github.io/check-fillit/"}
+      ]}
+    ]}
+  ]
+}
